@@ -1,0 +1,55 @@
+[
+  {
+    "title": "Need GitHub and Terraform Cloud access for new platform engineer",
+    "requester_name": "Ami Sato",
+    "requester_email": "ami.sato@company.internal",
+    "department": "Platform Engineering",
+    "request_text": "A new engineer joins on Monday and is blocked on GitHub and Terraform Cloud access. Please provision access before onboarding starts.",
+    "manager_name": "Kenji Watanabe",
+    "amount_jpy": null,
+    "due_date": "2026-04-08",
+    "target_systems": ["GitHub", "Terraform Cloud"],
+    "vendor_name": null,
+    "attachment_names": ["onboarding-checklist.pdf"]
+  },
+  {
+    "title": "Reimburse customer dinner after Osaka workshop",
+    "requester_name": "Nina Roy",
+    "requester_email": "nina.roy@company.internal",
+    "department": "Sales",
+    "request_text": "Please reimburse the dinner expense from the Osaka customer workshop. I added the reason but still need to upload the receipt scan.",
+    "manager_name": "Akira Fujimoto",
+    "amount_jpy": 18400,
+    "due_date": "2026-04-10",
+    "target_systems": [],
+    "vendor_name": null,
+    "attachment_names": []
+  },
+  {
+    "title": "Security and finance review for translation vendor onboarding",
+    "requester_name": "Mika Tan",
+    "requester_email": "mika.tan@company.internal",
+    "department": "Marketing Operations",
+    "request_text": "We want to onboard a translation agency for Japanese campaign localization. Please route for vendor onboarding and security review.",
+    "manager_name": "Ryo Hayashi",
+    "amount_jpy": 320000,
+    "due_date": "2026-04-18",
+    "target_systems": [],
+    "vendor_name": "KotobaWorks",
+    "attachment_names": ["vendor-intake-form.pdf", "security-questionnaire.docx"]
+  },
+  {
+    "title": "Purchase 25 Figma enterprise seats for design onboarding",
+    "requester_name": "Tara Menon",
+    "requester_email": "tara.menon@company.internal",
+    "department": "Design",
+    "request_text": "Please help procure 25 Figma enterprise seats for the design team expansion this quarter. This is time-sensitive because onboarding starts next week.",
+    "manager_name": "Daichi Mori",
+    "amount_jpy": 540000,
+    "due_date": "2026-04-12",
+    "target_systems": ["Figma"],
+    "vendor_name": "Figma",
+    "attachment_names": ["budget-approval.pdf"]
+  }
+]
+
