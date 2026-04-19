@@ -13,9 +13,10 @@ This project is intentionally scoped like a strong internship deliverable: it so
 - Generates an approver-friendly summary and follow-up questions
 - Lets reviewers approve, reject, or request more info from a dashboard
 
-## Why it fits Plaid's internship
+## Why it fits AI research and content roles
 
-- Focuses on internal operational efficiency rather than customer-facing product work
+- Shows how messy operational requests can be transformed into concise, reviewer-ready summaries
+- Highlights structured writing, follow-up generation, and explainable AI-assisted workflows
 - Uses `Python`, `TypeScript`, `Next.js`, `React`, and `Docker`
 - Maps cleanly to a future `GCP + Vertex AI + Cloud Run` production setup
 - Demonstrates AI integration with practical workflow automation instead of a generic chatbot
@@ -96,17 +97,17 @@ npm run dev
 - Replace rule-based triage with `Vertex AI` for structured extraction and richer summaries
 - Send reviewer notifications with `Pub/Sub + Cloud Functions`
 
-## Presentation angle
+## Communication angle
 
 Use this project to show:
 
 - how AI can reduce back-and-forth in internal workflows
 - how you balance product UX with operational correctness
 - how you structure an AI-assisted system so it can start rules-based and evolve into LLM-backed automation
+- how complex internal requests can be rewritten into clean, decision-ready summaries for professional audiences
 
 ## Resume-ready impact framing
 
 - Built an AI-assisted approval workflow tool for internal operations using `Next.js`, `TypeScript`, `FastAPI`, and `Docker`
 - Automated request classification, routing, and missing-information detection across procurement, expense, access, and vendor workflows
 - Designed the project for `GCP/Vertex AI` migration with a review dashboard, audit trail, and GitHub-ready documentation
-
